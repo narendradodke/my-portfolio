@@ -7,44 +7,44 @@ function Projects() {
 
   const projects = [
     {
-      title: "Hospital Management System",
-      description:
-        "A desktop-based hospital management system designed to manage hospital-related information and operations.",
-      technologies: ["VB.NET", "MS Access", "Visual Studio 2010"],
-      github: "https://github.com/narendradodke",
-      demo: "#",
-      image: "/hospital.png",
-      accent: "purple",
-    },
-    {
       title: "Personal Portfolio Website",
       description:
-        "A modern and responsive portfolio website built using React, JavaScript and CSS.",
-      technologies: ["React", "JavaScript", "CSS"],
+        "An interactive, responsive developer portfolio featuring animated stats, project & certificate modals, mini-projects showcase, timeline, and an EmailJS-powered contact form.",
+      technologies: ["React", "Vite", "JavaScript", "CSS", "Framer Motion", "EmailJS"],
       github: "https://github.com/narendradodke/my-portfolio",
       demo: "https://my-portfolio-ecru-mu-86.vercel.app/",
       image: "/portfolio.png",
       accent: "cyan",
     },
     {
-      title: "LensFrame — Photography Studio",
+      title: " Photography Studio Website",
       description:
-        "A luxury, cinematic photography studio website featuring dark and champagne gold UI, booking system, filterable portfolio gallery, and smooth animations.",
-      technologies: ["React", "FastAPI", "TypeScript", "Tailwind CSS", "Framer Motion"],
+        "A luxury, cinematic photography studio web app (LensFrame) with dark/light mode, filterable portfolio gallery, album & reels showcase, and a full-stack booking system backed by FastAPI and SQLite.",
+      technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "GSAP", "FastAPI", "Python", "SQLite"],
       github: "https://github.com/narendradodke/photography-website",
-      demo: "#",
+      demo: "https://photography-website-six-murex.vercel.app/",
       image: "/photography.png",
       accent: "amber",
     },
     {
       title: "Luxora — Luxury Jewellery Store",
       description:
-        "A premium full-stack jewellery e-commerce platform with elegant product catalog, bespoke consultation, cart management, and secure JWT authentication.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "Framer Motion"],
+        "A full-stack luxury jewellery e-commerce platform with a filterable product catalog, bespoke consultation booking, Zustand cart management, Prisma database, and JWT authentication.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "Zustand", "Framer Motion", "JWT"],
       github: "https://github.com/narendradodke/jewellery",
       demo: "#",
       image: "/jewellery.png",
       accent: "pink",
+    },
+    {
+      title: "DevLens — Developer Toolkit",
+      description:
+        "A privacy-first, 100% in-browser developer toolkit featuring JSON Studio, JWT Inspector, Web Worker-isolated Regex Playground, JSON Diff, Encode/Decode Lab, and Recipe Manager with zero telemetry.",
+      technologies: ["React", "Vite", "Tailwind CSS", "React Router", "Web Workers", "Vitest"],
+      github: "https://github.com/narendradodke/devlens",
+      demo: "#",
+      image: "/Devlens.png",
+      accent: "purple",
     },
   ];
 
